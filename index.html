@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>謎解き問題1</title>
+</head>
+<body>
+
+<h1>問題1</h1>
+
+<p>答えを入力してください</p>
+
+<input type="text" id="answer">
+<button onclick="checkAnswer()">回答</button>
+
+<p id="message"></p>
+
+<script>
+function checkAnswer() {
+    const answer = document.getElementById("answer").value;
+
+    if (answer === "さくら") {
+        document.getElementById("message").innerHTML =
+            "正解！次は図書館へ向かえ";
+    } else {
+        document.getElementById("message").innerHTML =
+            "不正解です";
+    }
+}
+</script>
+
+</body>
+</html>
